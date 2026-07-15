@@ -268,7 +268,11 @@ def build_pipeline() -> Pipeline:
             ("svd", TruncatedSVD(random_state=42)),
             (
                 "clf",
-                LogisticRegression(solver="saga", max_iter=10000, random_state=42),
+                LogisticRegression(
+                    solver="saga",
+                    max_iter=10000,
+                    random_state=42,
+                ),
             ),
         ]
     )
